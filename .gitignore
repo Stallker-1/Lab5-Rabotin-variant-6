@@ -1,0 +1,7 @@
+data/
+*.pt
+*.npz
+*.usearch
+.venv/
+__pycache__/
+.ipynb_checkpoints/
